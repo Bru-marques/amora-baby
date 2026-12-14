@@ -42,7 +42,7 @@ The app is a portfolio project and won't be marketed, so the real risk is low. W
 ## 3. Checklist by milestone
 
 ### Now: before any code
-- [ ] `.env` and `.env.*` in `.gitignore`. Real keys live only in Codespaces secrets.
+- [x] `.env` and `.env.*` in `.gitignore`. Real keys live only in Codespaces secrets.
 - [ ] Turn on Dependabot alerts in the repo settings (Security tab).
 - [ ] Decide: make the repo public before sharing it with recruiters: secret scanning and push protection are free on public repos. Check that no secret is in the history first.
 - [x] Add `SECURITY.md` (how to report a problem).
