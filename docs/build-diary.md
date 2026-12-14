@@ -16,3 +16,5 @@ Short notes after each step: what we did, what the AI got wrong, what I decided.
 - Decided: kept my README and LICENSE; left out the template's AGENTS.md and `.claude` file. Figtree font, Jest and expo-sqlite wait for my OK.
 - Added a Husky pre-commit hook (Husky "Get started" docs) that runs `npx tsc --noEmit`, so commits with type errors are blocked.
 - Watch out: `husky init` makes the hook run `npm test`, which would block every commit because there are no tests yet. Decided: TypeScript check only for now; ESLint and Prettier can come later.
+- Added ESLint (`npx expo lint`, eslint-config-expo) and Prettier wired into ESLint (Expo "Using ESLint and Prettier" guide), plus a GitHub Actions workflow with two jobs, ESLint and Prettier (GitHub "Building and testing Node.js" guide).
+- Decided: Prettier default settings; it skips Markdown, `docs/` and `assets/`, so my docs are never rewritten. The pre-commit hook stays TypeScript only.

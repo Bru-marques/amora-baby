@@ -5,20 +5,20 @@
  */
 
 export const colors = {
-  surface: '#F6F5F1',
-  raised: '#FFFFFF',
-  ink: '#1E2230',
-  muted: '#555B6B',
-  line: '#E2E1DB',
-  brand: '#3B3778',
-  brandSoft: '#E8E7F4',
-  danger: '#B3261E',
-  feed: '#A24A24',
-  feedSoft: '#FBE6DA',
-  sleep: '#15647A',
-  sleepSoft: '#DCEEF3',
-  diaper: '#3D6827',
-  diaperSoft: '#E4EFD9',
+  surface: "#F6F5F1",
+  raised: "#FFFFFF",
+  ink: "#1E2230",
+  muted: "#555B6B",
+  line: "#E2E1DB",
+  brand: "#3B3778",
+  brandSoft: "#E8E7F4",
+  danger: "#B3261E",
+  feed: "#A24A24",
+  feedSoft: "#FBE6DA",
+  sleep: "#15647A",
+  sleepSoft: "#DCEEF3",
+  diaper: "#3D6827",
+  diaperSoft: "#E4EFD9",
 } as const;
 
 /** Font size / line height. Caption (15) is the minimum text size. */
