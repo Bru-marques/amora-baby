@@ -86,4 +86,4 @@ npx expo start --web
 ## About me
 
 **Bruna Marques**, software developer, based in Ireland.
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [Case study](#)
+[LinkedIn](https://www.linkedin.com/in/bruna-r-marques) · [Case study](#)

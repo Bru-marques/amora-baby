@@ -1,0 +1,6 @@
+# Prettier also skips everything in .gitignore.
+# Our docs are written by hand: Prettier never rewrites them.
+*.md
+docs/
+package-lock.json
+assets/
